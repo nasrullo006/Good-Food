@@ -247,8 +247,103 @@
     font-size: 14px;
 }
 
+.section4 {
+    padding: 50px 20px 30px;
+}
+
+.t35 {
+    max-width: 1200px;
+    margin: 0 auto;
+    background: #F9FFF6;
+    border-radius: 20px;
+    padding: 60px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.t37 {
+    height: 45px;
+    margin-bottom: 20px;
+}
+
+.t38 {
+    font-size: 14px;
+    color: #757575;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+.t39 {
+    display: flex;
+    gap: 12px;
+}
+
+.t40 {
+    width: 36px;
+}
+
+.t42 {
+    font-size: 18px;
+    font-weight: 500;
+    color: #333;
+    margin-bottom: 25px;
+}
+
+.t43 {
+    font-size: 14px;
+    color: #757575;
+    margin-bottom: 15px;
+}
+
+.t45 {
+    display: flex;
+    margin-bottom: 20px;
+}
+
+.t46 {
+    padding: 10px 15px;
+    border: 1px solid #000;
+    border-right: none;
+    border-radius: 8px 0 0 8px;
+}
+
+.t47 {
+    background: #8BAC3E;
+    color: #fff;
+    padding: 10px 18px;
+    border-radius: 0 8px 8px 0;
+    font-size: 14px;
+}
+
+.t48 {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 10px;
+}
+
+.t49 {
+    width: 18px;
+}
+
+.t50 {
+    font-size: 14px;
+    color: #333;
+}
+
+.t51 {
+    text-align: center;
+    font-size: 12px;
+    color: #757575;
+    margin-top: 30px;
+}
+
+.t52 {
+    display: none;
+}
+
 @media (max-width: 550px) {
-    .t3, .t8, .t13 br, .t25, .t32:nth-child(n+5), .t33 {
+    .t3, .t8, .t13 br, .t25, .t32:nth-child(n+5), .t33, .t35, .t51 {
         display: none;
     }
 
@@ -313,5 +408,33 @@
 
     .t32 {
         width: 100%;
+    }
+
+    .section4 {
+        padding: 0;
+    }
+
+    .t52 {
+        display: flex;
+        justify-content: space-around;
+        padding: 15px 0;
+        background: #fff;
+        border-top: 1px solid #eee;
+    }
+
+    .t53 {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 6px;
+    }
+
+    .t54 {
+        width: 28px;
+    }
+
+    .t55 {
+        font-size: 14px;
+        color: #757575;
     }
 }
