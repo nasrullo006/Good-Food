@@ -1,0 +1,192 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Rubik', sans-serif;
+}
+
+.section1 {
+    position: relative;
+    padding: 20px;
+    overflow: hidden;
+}
+
+.section1::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: url(./Mask\ Group\ \(1\).png) center/cover;
+    opacity: 0.04;
+    z-index: -1;
+}
+
+.t1, .t10 {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.t3, .t7, .t14 {
+    display: flex;
+    align-items: center;
+}
+
+.t2 {
+    height: 45px;
+}
+
+.t3 {
+    gap: 30px;
+}
+
+.t4, .t8 {
+    font-size: 14px;
+    color: #757575;
+}
+
+.t8 {
+    color: #333;
+}
+
+.t5 {
+    position: relative;
+}
+
+.t6 {
+    position: absolute;
+    top: -15px;
+    right: -12px;
+    background: #E7462D;
+    color: #fff;
+    font-size: 8px;
+    padding: 2px 6px;
+    border-radius: 10px;
+}
+
+.t7 {
+    gap: 20px;
+}
+
+.t9, .t15 {
+    padding: 12px 22px;
+    border-radius: 50px;
+    font-size: 14px;
+    white-space: nowrap;
+}
+
+.t9 {
+    background: #8BAC3E;
+    color: #fff;
+}
+
+.t15 {
+    background: #F2F2F2;
+    color: #333;
+}
+
+.t10 {
+    margin-top: 50px;
+    gap: 20px;
+}
+
+.t11, .t16 {
+    width: 50%;
+}
+
+.t12 {
+    font-size: clamp(44px, 5vw, 64px);
+    color: #8BAC3E;
+    margin-bottom: 20px;
+}
+
+.t13 {
+    font-size: 16px;
+    color: #757575;
+    margin-bottom: 30px;
+}
+
+.t14 {
+    gap: 15px;
+}
+
+.t16 {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.t17 {
+    width: 85%;
+    max-width: 500px;
+}
+
+.t18 {
+    width: 70%;
+    max-width: 410px;
+    position: absolute;
+}
+
+.t19 {
+    width: 50%;
+    max-width: 290px;
+    position: absolute;
+    bottom: 5%;
+    left: 5%;
+}
+
+@media (max-width: 768px) {
+    .t3, .t8, .t13 br {
+        display: none;
+    }
+
+    .t10 {
+        flex-direction: column;
+        align-items: flex-start;
+        margin-top: 30px;
+    }
+
+    .t11 {
+        display: contents;
+    }
+
+    .t12 {
+        order: 1;
+        font-size: 42px;
+    }
+
+    .t16 {
+        order: 2;
+        width: 100%;
+        margin: 20px 0 40px;
+        justify-content: flex-start;
+    }
+
+    .t13 {
+        order: 3;
+        line-height: 1.6;
+    }
+
+    .t14 {
+        order: 4;
+    }
+
+    .t17 {
+        width: 260px;
+    }
+
+    .t18 {
+        width: 215px;
+        left: 22px;
+    }
+
+    .t19 {
+        width: 240px;
+        left: auto;
+        right: 0;
+        bottom: -15px;
+    }
+}
+
