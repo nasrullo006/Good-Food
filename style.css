@@ -137,59 +137,6 @@
     left: 5%;
 }
 
-@media (max-width: 768px) {
-    .t3, .t8, .t13 br {
-        display: none;
-    }
-
-    .t10 {
-        flex-direction: column;
-        align-items: flex-start;
-        margin-top: 30px;
-    }
-
-    .t11 {
-        display: contents;
-    }
-
-    .t12 {
-        order: 1;
-        font-size: 42px;
-    }
-
-    .t16 {
-        order: 2;
-        width: 100%;
-        margin: 20px 0 40px;
-        justify-content: flex-start;
-    }
-
-    .t13 {
-        order: 3;
-        line-height: 1.6;
-    }
-
-    .t14 {
-        order: 4;
-    }
-
-    .t17 {
-        width: 260px;
-    }
-
-    .t18 {
-        width: 215px;
-        left: 22px;
-    }
-
-    .t19 {
-        width: 240px;
-        left: auto;
-        right: 0;
-        bottom: -15px;
-    }
-}
-
 .section2 {
     padding: 50px 20px;
     overflow: hidden;
@@ -253,17 +200,118 @@
     align-items: center;
 }
 
-@media (max-width: 768px) {
-    .t21, .t22 {
-        font-size: 24px;
+.section3 {
+    padding: 50px 20px;
+}
+
+.t28 {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.t29, .t30 {
+    font-size: 38px;
+    font-weight: 500;
+}
+
+.t29 {
+    color: #333;
+}
+
+.t30 {
+    color: #8BAC3E;
+    margin-bottom: 35px;
+}
+
+.t31 {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.t32 {
+    width: 285px;
+}
+
+.t33 {
+    display: flex;
+    justify-content: center;
+    margin-top: 40px;
+}
+
+.t34 {
+    background: #8BAC3E;
+    color: #fff;
+    padding: 14px 30px;
+    border-radius: 50px;
+    font-size: 14px;
+}
+
+@media (max-width: 550px) {
+    .t3, .t8, .t13 br, .t25, .t32:nth-child(n+5), .t33 {
+        display: none;
     }
 
-    .t25 {
-        display: none;
+    .t10 {
+        flex-direction: column;
+        align-items: flex-start;
+        margin-top: 30px;
+    }
+
+    .t11 {
+        display: contents;
+    }
+
+    .t12 {
+        order: 1;
+        font-size: 42px;
+    }
+
+    .t16 {
+        order: 2;
+        width: 100%;
+        margin: 20px 0 40px;
+        justify-content: flex-start;
+    }
+
+    .t13 {
+        order: 3;
+        line-height: 1.6;
+    }
+
+    .t14 {
+        order: 4;
+    }
+
+    .t17 {
+        width: 260px;
+    }
+
+    .t18 {
+        width: 215px;
+        left: 22px;
+    }
+
+    .t19 {
+        width: 240px;
+        left: auto;
+        right: 0;
+        bottom: -15px;
+    }
+
+    .t21, .t22, .t29, .t30 {
+        font-size: 24px;
     }
 
     .t24 {
         width: 165px;
     }
-}
 
+    .t31 {
+        flex-direction: column;
+    }
+
+    .t32 {
+        width: 100%;
+    }
+}
